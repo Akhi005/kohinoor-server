@@ -1,0 +1,15 @@
+# Render.com blueprint — free hosting for the Kohinoor backend.
+# After connecting this repo on render.com, it auto-detects this file.
+# IMPORTANT: set GROQ_API_KEY in the Render dashboard (Environment) — never commit it.
+services:
+  - type: web
+    name: kohinoor-bot
+    runtime: python
+    plan: free
+    buildCommand: ""            # no dependencies — pure standard library
+    startCommand: "python3 app.py"
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false             # you paste this secret in the dashboard
+      - key: PYTHON_VERSION
+        value: "3.12.3"

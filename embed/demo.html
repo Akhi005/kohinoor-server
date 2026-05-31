@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kohinoor Akther Akhi — Portfolio (widget demo)</title>
+  <style>
+    *{margin:0;box-sizing:border-box}
+    body{font-family:system-ui,'Segoe UI',sans-serif;background:#0a0a14;color:#e9ecf5;
+      background-image:radial-gradient(60% 50% at 20% 0,rgba(109,139,255,.18),transparent),
+        radial-gradient(50% 40% at 90% 10%,rgba(34,211,238,.12),transparent)}
+    .wrap{max-width:760px;margin:0 auto;padding:80px 24px;text-align:center}
+    h1{font-size:46px;background:linear-gradient(135deg,#8aa0ff,#6d8bff);-webkit-background-clip:text;
+      background-clip:text;color:transparent;margin-bottom:8px}
+    .role{font-size:20px;color:#b9c0d8;margin-bottom:18px}
+    .lead{color:#9aa2bd;line-height:1.7;max-width:560px;margin:0 auto 36px}
+    .stats{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
+    .stat{background:#11141f;border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:22px 34px}
+    .stat b{display:block;font-size:30px;color:#6d8bff}.stat span{font-size:13px;color:#9aa2bd}
+    .hint{margin-top:50px;color:#6b7390;font-size:13px}
+    .hint b{color:#8aa0ff}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Kohinoor Akther Akhi</h1>
+    <div class="role">Software Developer &amp; Builder</div>
+    <p class="lead">This is a sample portfolio page showing the embeddable Kohinoor chat widget.
+      Look at the bottom-right corner → click the 💬 bubble and chat.</p>
+    <div class="stats">
+      <div class="stat"><b>💻</b><span>Web Dev</span></div>
+      <div class="stat"><b>🤖</b><span>Automation</span></div>
+      <div class="stat"><b>🐧</b><span>Linux</span></div>
+    </div>
+    <p class="hint">👉 The <b>💬 bubble</b> bottom-right is the embeddable widget — it works on any site,
+      including static GitHub Pages, with no server.</p>
+  </div>
+
+  <!-- ===== Embed: copy these two blocks into any site ===== -->
+  <script>
+    window.KohinoorWidget = {
+      accent: "#6d8bff",
+      position: "right",
+      backend: "",   /* leave "" for client-side, or set "http://127.0.0.1:8765/api/chat" for full AI */
+      profile: {
+        name: "Kohinoor Akther Akhi",
+        avatar_emoji: "🪄",
+        email: "kohinooraktherakhi5539@gmail.com",
+        location: "Bangladesh",
+        bio: "Hi! I'm Kohinoor Akther Akhi. I build web apps and personal automation tools. I love turning repetitive work into simple software and learning new tech along the way.",
+        open_to: "Freelance work, collaborations, and interesting full-time roles.",
+        fun_fact: "I'd rather spend an hour automating a 5-minute task — and enjoy every minute of it.",
+        skills: ["Python", "JavaScript", "PHP / Laravel", "HTML / CSS", "Web development", "Automation & scripting", "Linux / Ubuntu"],
+        interests: ["Building side projects", "Automation", "Learning new frameworks"],
+        projects: [
+          { name: "Aerotia Website", description: "A website project I built." },
+          { name: "Kohinoor AI Bot", description: "A personal AI that knows me, chats with anyone, and safely automates my machine." }
+        ],
+        links: { github: "", linkedin: "", portfolio: "" }
+      }
+    };
+  </script>
+  <script src="kohinoor-widget.js"></script>
+  <!-- ===================================================== -->
+</body>
+</html>

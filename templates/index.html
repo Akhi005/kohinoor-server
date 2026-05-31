@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kohinoor · Personal AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪄</text></svg>">
+</head>
+<body>
+  <div class="kohinoor-bg"></div>
+
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-orb" id="brandOrb">🪄</div>
+        <div>
+          <h1 id="botName">Kohinoor</h1>
+          <p class="brand-sub">Personal AI</p>
+        </div>
+      </div>
+
+      <div class="owner-card">
+        <div class="avatar" id="ownerAvatar">🪄</div>
+        <div class="owner-meta">
+          <strong id="ownerName">…</strong>
+          <span id="ownerTagline">loading…</span>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-btn active" data-view="chat"><span>💬</span> Chat</button>
+        <button class="nav-btn" data-view="about"><span>👤</span> About me</button>
+        <button class="nav-btn owner-only hidden" data-view="files"><span>📁</span> Files</button>
+        <button class="nav-btn owner-only hidden" data-view="tasks"><span>⚙️</span> Tasks</button>
+        <button class="nav-btn owner-only hidden" data-view="profile"><span>✏️</span> Edit profile</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-row">
+          <span class="dot" id="provDot"></span>
+          <span id="provLabel">connecting…</span>
+        </div>
+        <button id="ownerBtn" class="ghost-btn">🔒 Owner mode</button>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- CHAT -->
+      <section class="view active" id="view-chat">
+        <header class="view-head">
+          <h2>Chat with me</h2>
+          <p class="muted">Ask anything — about me, code, ideas, or life.</p>
+        </header>
+        <div class="chat-scroll" id="chatScroll">
+          <div class="suggestions" id="suggestions"></div>
+        </div>
+        <form class="composer" id="composer">
+          <textarea id="input" rows="1" placeholder="Type a message…" autocomplete="off"></textarea>
+          <button type="submit" id="sendBtn" aria-label="Send">➤</button>
+        </form>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="view" id="view-about">
+        <header class="view-head"><h2>About <span id="aboutName"></span></h2></header>
+        <div class="about-grid" id="aboutGrid"></div>
+      </section>
+
+      <!-- FILES (owner) -->
+      <section class="view" id="view-files">
+        <header class="view-head">
+          <h2>Files <span class="badge">owner</span></h2>
+          <p class="muted">Limited to your allow-listed folders only.</p>
+        </header>
+        <div class="fs-bar">
+          <input id="fsPath" placeholder="(folder relative to sandbox)" />
+          <button id="fsGo" class="btn">Open</button>
+        </div>
+        <div class="fs-body">
+          <ul class="fs-list" id="fsList"></ul>
+          <div class="fs-viewer" id="fsViewer">
+            <div class="muted">Select a file to view / edit.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TASKS (owner) -->
+      <section class="view" id="view-tasks">
+        <header class="view-head">
+          <h2>Tasks <span class="badge">owner</span></h2>
+          <p class="muted">Automate commands on your machine.</p>
+        </header>
+        <form class="task-form" id="taskForm">
+          <input id="taskDesc" placeholder="Description (e.g. Morning startup)" required />
+          <input id="taskCmds" placeholder="Commands, separated by ; (e.g. code . ; google-chrome)" required />
+          <button class="btn">+ Add task</button>
+        </form>
+        <ul class="task-list" id="taskList"></ul>
+      </section>
+
+      <!-- PROFILE EDITOR (owner) -->
+      <section class="view" id="view-profile">
+        <header class="view-head">
+          <h2>Edit profile <span class="badge">owner</span></h2>
+          <p class="muted">This is what the bot tells everyone. No secrets here.</p>
+        </header>
+        <textarea id="profileJson" class="json-editor" spellcheck="false"></textarea>
+        <div class="row">
+          <button id="saveProfile" class="btn">💾 Save profile</button>
+          <span id="profileMsg" class="muted"></span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Owner login modal -->
+  <div class="modal hidden" id="loginModal">
+    <div class="modal-card">
+      <h3>🔒 Owner mode</h3>
+      <p class="muted" id="loginHint">Enter your PIN to unlock device tools.</p>
+      <input id="pinInput" type="password" inputmode="numeric" placeholder="PIN" />
+      <div class="row">
+        <button id="loginSubmit" class="btn">Unlock</button>
+        <button id="loginCancel" class="ghost-btn">Cancel</button>
+      </div>
+      <p id="loginErr" class="err"></p>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

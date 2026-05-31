@@ -1,0 +1,43 @@
+{
+  "name": "Kohinoor Akther Akhi",
+  "tagline": "Software developer & builder of useful things",
+  "email": "kohinooraktherakhi5539@gmail.com",
+  "location": "Bangladesh",
+  "avatar_emoji": "🪄",
+  "bio": "Hi! I'm Kohinoor Akther Akhi. I build web apps and personal automation tools. I love turning repetitive work into simple software and learning new tech along the way. This little assistant is my AI twin — ask it anything about me.",
+  "skills": [
+    "Python",
+    "JavaScript",
+    "PHP / Laravel",
+    "HTML / CSS",
+    "Web development",
+    "Automation & scripting",
+    "Linux / Ubuntu"
+  ],
+  "projects": [
+    {
+      "name": "Aerotia Website",
+      "description": "A website project I built.",
+      "link": ""
+    },
+    {
+      "name": "Personal Automation Bot (Kohinoor)",
+      "description": "This very assistant — a local-first AI bot that knows me, chats about anything, and can safely automate tasks on my machine.",
+      "link": ""
+    }
+  ],
+  "links": {
+    "github": "",
+    "linkedin": "",
+    "portfolio": "",
+    "twitter": ""
+  },
+  "interests": [
+    "Building side projects",
+    "Automation",
+    "Learning new frameworks"
+  ],
+  "fun_fact": "I'd rather spend an hour automating a 5-minute task — and enjoy every minute of it.",
+  "open_to": "Freelance work, collaborations, and interesting full-time roles.",
+  "_note_to_owner": "Edit this file (or use the in-app Edit Profile panel) to make the bot truly 'know you'. Everything here is what the bot tells visitors. Do NOT put secrets here — anyone who chats with the public bot can learn this info."
+}

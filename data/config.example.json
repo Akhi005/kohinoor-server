@@ -1,0 +1,34 @@
+{
+  "bot_name": "Kohinoor",
+  "llm": {
+    "provider": "groq",
+    "_providers": "auto | ollama | groq | gemini | offline",
+    "ollama": {
+      "host": "http://localhost:11434",
+      "model": "llama3.2"
+    },
+    "groq": {
+      "api_key_env": "GROQ_API_KEY",
+      "model": "llama-3.3-70b-versatile"
+    },
+    "gemini": {
+      "api_key_env": "GEMINI_API_KEY",
+      "model": "gemini-1.5-flash"
+    }
+  },
+  "owner": {
+    "pin_hash": "",
+    "pin_salt": "",
+    "_note": "Leave empty on public deploys so owner tools stay locked."
+  },
+  "tools": {
+    "allowed_dirs": ["~/personal-bot/sandbox"],
+    "max_read_bytes": 200000,
+    "allow_write": true,
+    "_note": "Owner-only file tools. Irrelevant on a public deploy (no PIN = locked)."
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8765
+  }
+}

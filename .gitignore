@@ -1,0 +1,8 @@
+# Secrets & local state — never commit these
+data/config.json
+data/tasks.db
+sandbox/
+__pycache__/
+*.pyc
+
+# If you deploy, commit a sanitized example instead of the real config.
